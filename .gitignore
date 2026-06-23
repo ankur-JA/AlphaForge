@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+*.py[cod]
+*.log
+.coverage
+htmlcov/
+frontend/node_modules/
+frontend/dist/
+data/
+graphify-out/
